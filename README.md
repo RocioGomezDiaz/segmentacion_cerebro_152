@@ -49,7 +49,7 @@ Los escáneres reales no dan un brillo uniforme. Simulo un gradiente suave de ±
 
 Los errores se compensan en el total pero no en cada región. Un estudio que mida el volumen de una zona concreta se vería afectado aunque el volumen global parezca correcto.
 
-![Cambio en el volumen de sustancia gris por zonas](images/fig_sesgo.png)
+![Cambio en el volumen de sustancia gris por zonas](fig_sesgo.png)
 
 | | Acuerdo | Dice LCR | Dice gris | Dice blanca |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ Mi corrección 1D ajusta un polinomio de segundo grado al brillo de lo que k-mea
 
 El diagnóstico apunta a que la hipótesis de partida era falsa: **en la imagen original el brillo mediano de la sustancia blanca no es constante en z** (de ~0,76 abajo a ~0,86 hacia z ≈ 100 y ~0,77 arriba, una variación de más del 10 %). La corrección interpretó esa variación como sesgo del escáner. Esa variación es compatible con diferencias anatómicas reales (por ejemplo, cerebelo y tronco encefálico en la parte inferior, o vóxeles mixtos en la superior), pero no lo he comprobado.
 
-![Brillo mediano de la sustancia blanca según la altura](images/fig_blanca_z.png)
+![Brillo mediano de la sustancia blanca según la altura](fig_blanca_z.png)
 
 La corrección profesional **N4 en 3D** (SimpleITK) mejora el resultado solo en parte y no iguala el original.
 
